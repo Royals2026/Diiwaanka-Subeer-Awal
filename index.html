@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beelweynta Subeer Awal Ee Malmö, Sweden</title>
+<style>
+  body {
+    margin: 0;
+    padding: 20px;
+    background: #eef0f7;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    color: #18181b;
+  }
+  .card {
+    max-width: 560px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 14px 36px rgba(24, 24, 27, 0.12);
+  }
+  .hero {
+    background: linear-gradient(135deg, #4f6df5, #7c3aed);
+    color: #ffffff;
+    padding: 28px 24px;
+  }
+  .hero h1 {
+    margin: 8px 0;
+    font-size: 22px;
+    line-height: 1.25;
+  }
+  .hero p {
+    margin: 0;
+    font-size: 14px;
+    opacity: 0.95;
+  }
+  .badge {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    background: rgba(255, 255, 255, 0.22);
+    padding: 4px 10px;
+    border-radius: 999px;
+  }
+  form {
+    padding: 24px;
+  }
+  .field {
+    margin-bottom: 16px;
+  }
+  label.title {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+  }
+  input[type="text"],
+  input[type="tel"],
+  input[type="email"] {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    border: 1.5px solid #e2e5ee;
+    border-radius: 12px;
+    font-size: 14px;
+    background: #fafbfe;
+  }
+  input:focus {
+    outline: none;
+    border-color: #5b46f6;
+    background: #ffffff;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .opt {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 12px;
+    border: 1.5px solid #e2e5ee;
+    border-radius: 12px;
+    background: #fafbfe;
+    font-size: 13.5px;
+    cursor: pointer;
+    transition: opacity 0.2s, border-color 0.2s, background 0.2s;
+  }
+  .opt.checked {
+    border-color: #5b46f6;
+    background: #f3f1ff;
+    font-weight: 600;
+  }
+  .opt.disabled {
+    opacity: 0.42;
+    cursor: not-allowed;
+    background: #f1f5f9;
+  }
+  .opt.disabled input {
+    cursor: not-allowed;
+  }
+  .consent {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 12.5px;
+    color: #6b7280;
+    margin: 18px 0;
+  }
+  button {
+    width: 100%;
+    border: none;
+    border-radius: 12px;
+    padding: 14px;
+    font-size: 15px;
+    font-weight: 700;
+    color: #ffffff;
+    background: linear-gradient(135deg, #5b46f6, #7c3aed);
+    cursor: pointer;
+  }
+  button:disabled {
+    opacity: 0.65;
+    cursor: wait;
+  }
+  .error-box {
+    display: none;
+    margin-bottom: 14px;
+    padding: 12px 14px;
+    border-radius: 12px;
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    color: #991b1b;
+    font-size: 13.5px;
+  }
+  .thank-you {
+    display: none;
+    padding: 36px 24px;
+    text-align: center;
+    outline: none;
+  }
+  .check-circle {
+    width: 62px;
+    height: 62px;
+    margin: 0 auto 16px;
+    border-radius: 999px;
+    background: #ede9fe;
+    color: #5b46f6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    font-weight: 800;
+  }
+  .thank-you h2 {
+    margin: 0 0 10px;
+    font-size: 22px;
+  }
+  .thank-you p {
+    margin: 0 0 22px;
+    font-size: 14.5px;
+    line-height: 1.55;
+    color: #4b5563;
+  }
+  .secondary-btn {
+    background: #f3f4f6;
+    color: #18181b;
+    border: 1.5px solid #d1d5db;
+  }
+  .footer {
+    text-align: center;
+    padding: 0 24px 20px;
+    font-size: 12px;
+    color: #6b7280;
+  }
+  @media (max-width: 480px) {
+    .grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="hero">
+    <span class="badge">DIIWAANGELIN RASMI AH</span>
+    <h1>Beelweynta Subeer Awal Ee Malmö, Sweden.</h1>
+    <p>Fadlan si sax ah u buuxi xogtaada. Xogta waxaa si ammaan ah u arki kara guddida sare ee maamulka (GDPR).</p>
+  </div>
+
+  <form id="regForm">
+    <div id="errorBox" class="error-box"></div>
+
+    <div class="field">
+      <label class="title" for="magaca">Magacaaga oo dhameystiran *</label>
+      <input id="magaca" type="text" name="Magaca" placeholder="Tusaale: Axmed Cali Maxamed" required>
+    </div>
+
+    <div class="field">
+      <label class="title">Jinsiga *</label>
+      <div class="grid" data-group="jinsiga">
+        <label class="opt"><input type="checkbox" name="Jinsiga" value="Male/Lab"> Male/Lab</label>
+        <label class="opt"><input type="checkbox" name="Jinsiga" value="Female/Dheddig"> Female/Dheddig</label>
+      </div>
+    </div>
+
+    <div class="field">
+      <label class="title" for="magaalada">Magaalada aad dagantahay *</label>
+      <input id="magaalada" type="text" name="Magaalada" placeholder="Tusaale: Malmö" required>
+    </div>
+
+    <div class="field">
+      <label class="title">Beesha aad subeer awal ka tahay *</label>
+      <div class="grid" data-group="beesha">
+        <label class="opt"><input type="checkbox" name="Beesha" value="Sacad Muuse"> Sacad Muuse</label>
+        <label class="opt"><input type="checkbox" name="Beesha" value="Ciise Muuse"> Ciise Muuse</label>
+        <label class="opt"><input type="checkbox" name="Beesha" value="Afgaab Muuse"> Afgaab Muuse</label>
+        <label class="opt"><input type="checkbox" name="Beesha" value="Cabdalle Muuse"> Cabdalle Muuse</label>
+        <label class="opt"><input type="checkbox" name="Beesha" value="Cigalle Muuse"> Cigalle Muuse</label>
+        <label class="opt"><input type="checkbox" name="Beesha" value="Celi Muuse"> Celi Muuse</label>
+        <label class="opt"><input type="checkbox" name="Beesha" value="Cumar Muuse"> Cumar Muuse</label>
+        <label class="opt"><input type="checkbox" name="Beesha" value="Cabdi Muuse"> Cabdi Muuse</label>
+      </div>
+    </div>
+
+    <div class="field">
+      <label class="title" for="jufadda">Jufadda aad kasii tahay beeshaada *</label>
+      <input id="jufadda" type="text" name="Jufadda" placeholder="Qor jufaddaada" required>
+    </div>
+
+    <div class="field">
+      <label class="title" for="telefan">Telefan numberkaaga *</label>
+      <input id="telefan" type="tel" name="Telefan" placeholder="+46 70 000 00 00" required>
+    </div>
+
+    <div class="field">
+      <label class="title" for="gmail">Gmail'kaaga *</label>
+      <input id="gmail" type="email" name="Gmail" placeholder="magacaaga@gmail.com" required>
+    </div>
+
+    <label class="consent">
+      <input id="gdprBox" type="checkbox" name="GDPR" value="Waa ogolahay" required>
+      <span>Waxaan ogolahay in xogtayda loo kaydiyo si ay u isticmaasho guddida sare ee Beelweynta Subeer Awal Ee Malmö, Sweden.</span>
+    </label>
+
+    <button id="submitBtn" type="submit">Dir Diiwaangelinta →</button>
+  </form>
+
+  <div id="thankYou" class="thank-you" tabindex="-1">
+    <div class="check-circle">✓</div>
+    <h2>Waad ku mahadsan tahay is-diiwaangelinta!</h2>
+    <p>Xogtaada si guul leh ayaa loogu daray diiwaanka, waxaana si ammaan ah u kaydin doona guddida sare ee <strong>Beelweynta Subeer Awal Ee Malmö, Sweden</strong>.</p>
+    <button id="resetBtn" type="button" class="secondary-btn">Diiwaangeli qof kale</button>
+  </div>
+
+  <div class="footer">© 2026 Beelweynta Subeer Awal Ee Malmö, Sweden</div>
+</div>
+
+<script>
+(function () {
+  var SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwKtBkwEObVrMu11qQXPpC3XBTeaocKUNT8seuXMGMOIVrszUabpnhROZREy4svcv2P/exec';
+
+  var form = document.getElementById('regForm');
+  var btn = document.getElementById('submitBtn');
+  var errorBox = document.getElementById('errorBox');
+  var thankYou = document.getElementById('thankYou');
+  var resetBtn = document.getElementById('resetBtn');
+  var btnText = btn ? btn.textContent : 'Dir Diiwaangelinta →';
+
+  function showError(msg) {
+    if (!errorBox) return;
+    errorBox.textContent = msg;
+    errorBox.style.display = 'block';
+    errorBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+
+  function clearError() {
+    if (!errorBox) return;
+    errorBox.textContent = '';
+    errorBox.style.display = 'none';
+  }
+
+  document.querySelectorAll('.grid[data-group]').forEach(function (group) {
+    var boxes = Array.prototype.slice.call(group.querySelectorAll('input[type="checkbox"]'));
+    function sync() {
+      var checked = null;
+      for (var i = 0; i < boxes.length; i++) {
+        if (boxes[i].checked) { checked = boxes[i]; break; }
+      }
+      boxes.forEach(function (cb) {
+        var lbl = cb.closest('.opt');
+        if (checked) {
+          var isSel = cb === checked;
+          cb.disabled = !isSel;
+          if (lbl) {
+            lbl.classList.toggle('checked', isSel);
+            lbl.classList.toggle('disabled', !isSel);
+          }
+        } else {
+          cb.disabled = false;
+          if (lbl) lbl.classList.remove('checked', 'disabled');
+        }
+      });
+    }
+    boxes.forEach(function (cb) {
+      cb.addEventListener('change', function () { clearError(); sync(); });
+    });
+  });
+
+  if (!form) return;
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    clearError();
+
+    var jinsi = document.querySelector('input[name="Jinsiga"]:checked');
+    var beel = document.querySelector('input[name="Beesha"]:checked');
+
+    if (!jinsi) { showError('Fadlan dooro Jinsiga (Male/Lab ama Female/Dheddig).'); return; }
+    if (!beel) { showError('Fadlan dooro Beesha aad Subeer Awal ka tahay.'); return; }
+
+    var params = new URLSearchParams();
+    params.append('Magaca', document.getElementById('magaca').value.trim());
+    params.append('Jinsiga', jinsi.value);
+    params.append('Magaalada', document.getElementById('magaalada').value.trim());
+    params.append('Beesha', beel.value);
+    params.append('Jufadda', document.getElementById('jufadda').value.trim());
+    params.append('Telefan', document.getElementById('telefan').value.trim());
+    params.append('Gmail', document.getElementById('gmail').value.trim());
+    var gdpr = document.getElementById('gdprBox');
+    params.append('GDPR', gdpr && gdpr.checked ? 'Waa ogolahay' : 'Maya');
+
+    if (btn) { btn.disabled = true; btn.textContent = 'Waa la dirayaa...'; }
+
+    fetch(SCRIPT_URL, { method: 'POST', mode: 'no-cors', body: params })
+      .then(function () {
+        form.style.display = 'none';
+        if (thankYou) { thankYou.style.display = 'block'; thankYou.focus(); }
+      })
+      .catch(function () {
+        showError('Cilad ayaa dhacday. Fadlan mar kale isku day.');
+        if (btn) { btn.disabled = false; btn.textContent = btnText; }
+      });
+  });
+
+  if (resetBtn) {
+    resetBtn.addEventListener('click', function () {
+      form.reset();
+      document.querySelectorAll('.grid[data-group] input[type="checkbox"]').forEach(function (cb) {
+        cb.disabled = false;
+        var lbl = cb.closest('.opt');
+        if (lbl) lbl.classList.remove('checked', 'disabled');
+      });
+      clearError();
+      if (btn) { btn.disabled = false; btn.textContent = btnText; }
+      if (thankYou) thankYou.style.display = 'none';
+      form.style.display = 'block';
+    });
+  }
+})();
+</script>
+</body>
+</html>
